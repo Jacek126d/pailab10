@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" 
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://java.sun.com/jsf/html">
+    <h:head>
+        <title>Dodawanie nowego klienta VIP</title>
+    </h:head>
+    <h:body>
+        <h:form>
+            <h3>Dodawanie nowego klienta</h3>
+            <h:panelGrid columns="3">
+                <h:outputLabel for="firstName" value="Imię"/> 
+                <h:inputText id="firstName" value="#{premiumCustomer.firstName}"/>
+                <h:message for="firstName"/>
+
+                <h:outputLabel for="middleName" value="Drugie imię"/> 
+                <h:inputText id="middleName" value="#{premiumCustomer.middleName}"/>
+                <h:message for="middleName"/>
+
+                <h:outputLabel for="lastName" value="Nazwisko"/> 
+                <h:inputText id="lastName" value="#{premiumCustomer.lastName}"/>
+                <h:message for="lastName"/>
+
+                <h:outputLabel for="email" value="E-mail"/> 
+                <h:inputText id="email" value="#{premiumCustomer.email}"/>
+                <h:message for="email"/>
+
+                <h:outputLabel for="discountCode" value="Kod rabatowy"/> 
+                <h:inputText id="discountCode" value="#{premiumCustomer.discountCode}"/>
+                <h:message for="discountCode"/>
+                
+                <h:panelGroup/>
+                <h:commandButton value="Prześlij" action="#{premiumCustomerController.saveCustomer}"/>
+            </h:panelGrid>
+        </h:form>
+    </h:body>
+</html>
+
